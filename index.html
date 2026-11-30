@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#102a28">
+  <meta name="description" content="Thư viện đề thi, tài liệu chuyên đề và bài luyện Toán 12 có lời giải.">
+  <title>Góc Toán 12 — Thư viện luyện đề</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="catalog.js" defer></script>
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <a class="skip" href="#thu-vien">Đến thư viện</a>
+  <header class="top">
+    <div class="wrap top-inner">
+      <a class="brand" href="./"><span aria-hidden="true">∑</span> Góc Toán 12</a>
+      <nav aria-label="Điều hướng chính">
+        <a href="#theo-chuong">Theo chương</a>
+        <a href="#thu-vien">Thư viện</a>
+        <a href="#luyen-nhanh">Luyện nhanh</a>
+      </nav>
+    </div>
+  </header>
+  <main>
+    <section class="hero">
+      <div class="wrap hero-inner">
+        <div>
+          <p class="eyebrow">ÔN THI TỐT NGHIỆP THPT</p>
+          <h1>Vững Toán 12,<br>tự tin vào kỳ thi.</h1>
+          <p class="intro">Ôn công thức theo chương, tập giải các câu tiêu biểu và tìm đề luyện thi theo năm.</p>
+          <a class="primary" href="#theo-chuong">Ôn theo chương</a>
+        </div>
+        <canvas id="graph" width="540" height="346" aria-hidden="true"></canvas>
+      </div>
+    </section>
+    <section class="wrap section" id="theo-chuong" aria-labelledby="chapter-title">
+      <div class="heading">
+        <h2 id="chapter-title">Ôn theo chương</h2>
+        <p>Toán 12 · Kết nối tri thức với cuộc sống</p>
+      </div>
+      <ol class="chapter-list">
+        <li><a href="#chuong-1">Chương I · Đạo hàm</a></li>
+        <li><a href="#chuong-2">Chương II · Vectơ</a></li>
+        <li><a href="#chuong-3">Chương III · Thống kê</a></li>
+        <li><a href="#chuong-4">Chương IV · Tích phân</a></li>
+        <li><a href="#chuong-5">Chương V · Tọa độ</a></li>
+        <li><a href="#chuong-6">Chương VI · Xác suất</a></li>
+      </ol>
+      <article class="chapter" id="chuong-1">
+        <h3>I. Ứng dụng đạo hàm để khảo sát và vẽ đồ thị của hàm số</h3>
+        <h4>Lý thuyết / Công thức</h4>
+        <p>Nếu f′(x) &gt; 0 trên một khoảng thì f đồng biến ở đó. Nếu f′(x) &lt; 0 thì f nghịch biến. Để tìm giá trị lớn nhất trên đoạn, so sánh giá trị tại hai đầu mút và các điểm tới hạn bên trong đoạn.</p>
+        <h4>Dạng bài</h4>
+        <p>Tối ưu hóa lợi nhuận bằng đạo hàm.</p>
+        <h4>Đề bài</h4>
+        <p>Một công ty xử lý x tấn nguyên liệu mỗi tháng, với 1 ≤ x ≤ 200. Doanh thu là 60x và chi phí là 0,001x³ + 30x + 10, đều tính bằng triệu đồng. Tìm lợi nhuận lớn nhất.</p>
+        <p class="source"><a href="https://toanmath.com/toanmath-pdf/de-chinh-thuc-ky-thi-tot-nghiep-thpt-nam-2026-mon-toan.pdf#page=4">THPT 2026 · Mã 0101 · Phần III, câu 6</a> · Tóm lược đề</p>
+        <details><summary>Lời giải</summary>
+          <p>Lợi nhuận P(x) = 60x − (0,001x³ + 30x + 10) = −0,001x³ + 30x − 10.</p>
+          <p>P′(x) = 30 − 0,003x². Trên [1; 200], đạo hàm dương khi x &lt; 100 và âm khi x &gt; 100. Lợi nhuận tăng đến x = 100 rồi giảm.</p>
+          <p><strong>Đáp án</strong> P(100) = 1.990 triệu đồng, đạt khi xử lý 100 tấn.</p>
+        </details>
+      </article>
+      <article class="chapter" id="chuong-2">
+        <h3>II. Vectơ và hệ trục tọa độ trong không gian</h3>
+        <h4>Lý thuyết / Công thức</h4>
+        <p>Với A(xₐ; yₐ; zₐ) và B(xᵦ; yᵦ; zᵦ), tọa độ vectơ AB là (xᵦ − xₐ; yᵦ − yₐ; zᵦ − zₐ).</p>
+        <h4>Dạng bài</h4>
+        <p>Tính tọa độ vectơ từ hai điểm.</p>
+        <h4>Đề bài</h4>
+        <p>Trong Oxyz, cho A(1; 5; 1), B(3; 3; 1). Tìm tọa độ vectơ AB.</p>
+        <p class="source"><a href="https://toanmath.com/toanmath-pdf/de-chinh-thuc-ky-thi-tot-nghiep-thpt-nam-2026-mon-toan.pdf#page=1">THPT 2026 · Mã 0101 · Phần I, câu 5</a> · Tóm lược đề</p>
+        <details><summary>Lời giải</summary>
+          <p>Lấy tọa độ điểm cuối B trừ tọa độ điểm đầu A theo thứ tự x, y, z. Ta có (3 − 1; 3 − 5; 1 − 1) = (2; −2; 0).</p>
+          <p><strong>Đáp án</strong> (2; −2; 0).</p>
+        </details>
+      </article>
+      <article class="chapter" id="chuong-3">
+        <h3>III. Các số đặc trưng đo mức độ phân tán của mẫu số liệu ghép nhóm</h3>
+        <h4>Lý thuyết / Công thức</h4>
+        <p>Gọi xᵢ là trung điểm nhóm và nᵢ là tần số nhóm, n = ∑nᵢ. Số trung bình x̄ = (∑nᵢxᵢ)/n. Phương sai s² = (∑nᵢxᵢ²)/n − x̄². Độ lệch chuẩn s = √s².</p>
+        <h4>Dạng bài</h4>
+        <p>Tính phương sai và độ lệch chuẩn từ bảng tần số ghép nhóm.</p>
+        <h4>Đề bài</h4>
+        <p>Thời gian đi bộ của 10 học sinh được chia thành các nhóm [10; 20), [20; 30), [30; 40) phút với tần số tương ứng 2, 6, 2. Tính phương sai và độ lệch chuẩn của mẫu ghép nhóm.</p>
+        <p class="source">Bài tự soạn</p>
+        <details><summary>Lời giải</summary>
+          <p>Ba giá trị đại diện là 15, 25 và 35 phút. Ta có x̄ = (2 × 15 + 6 × 25 + 2 × 35)/10 = 25 phút.</p>
+          <p>Tính phương sai s² = (2 × 15² + 6 × 25² + 2 × 35²)/10 − 25² = 40 phút².</p>
+          <p><strong>Đáp án</strong> s² = 40 phút² và s = √40 ≈ 6,32 phút.</p>
+        </details>
+      </article>
+      <article class="chapter" id="chuong-4">
+        <h3>IV. Nguyên hàm và tích phân</h3>
+        <h4>Lý thuyết / Công thức</h4>
+        <p>Tiết diện vuông góc với trục quay có dạng vành khăn khi 0 ≤ r(x) ≤ R(x). Với bán kính ngoài R và bán kính trong r, diện tích tiết diện là A(x) = π(R(x)² − r(x)²). Thể tích là tích phân của A(x) theo x.</p>
+        <h4>Dạng bài</h4>
+        <p>Tính thể tích vật thể tròn xoay sau khi khoan lỗ dọc theo trục.</p>
+        <h4>Đề bài</h4>
+        <p>Quay nửa trên của miền elip x²/2,25 + y² ≤ 1 quanh Ox, rồi khoan một lỗ xuyên trục bán kính 0,2 cm. Mỗi đơn vị tọa độ tương ứng 1 cm. Tính thể tích còn lại, làm tròn đến 0,01 cm³.</p>
+        <p class="source"><a href="https://toanmath.com/toanmath-pdf/de-chinh-thuc-ky-thi-tot-nghiep-thpt-nam-2026-mon-toan.pdf#page=3">THPT 2026 · Mã 0101 · Phần III, câu 3</a> · Tóm lược đề</p>
+        <details><summary>Lời giải</summary>
+          <p>Bán kính ngoài thỏa R(x)² = 1 − x²/2,25. Còn vật liệu tại những vị trí có R(x) ≥ 0,2, tức |x| ≤ a = √2,16.</p>
+          <p>Do đối xứng, V = 2π ∫₀ᵃ (0,96 − x²/2,25) dx = 2π(0,96a − a³/6,75). Thay a² = 2,16, ta được V = 1,28π√2,16 cm³.</p>
+          <p><strong>Đáp án</strong> 5,91 cm³.</p>
+        </details>
+      </article>
+      <article class="chapter" id="chuong-5">
+        <h3>V. Phương pháp tọa độ trong không gian</h3>
+        <h4>Lý thuyết / Công thức</h4>
+        <p>Mặt phẳng qua M(x₀; y₀; z₀) và vuông góc với vectơ khác 0 có tọa độ (a; b; c) có phương trình a(x − x₀) + b(y − y₀) + c(z − z₀) = 0.</p>
+        <h4>Dạng bài</h4>
+        <p>Viết phương trình mặt phẳng biết một điểm và vectơ pháp tuyến.</p>
+        <h4>Đề bài</h4>
+        <p>Viết phương trình mặt phẳng qua M(1; −2; 3) và vuông góc với vectơ n = (2; 1; −1).</p>
+        <p class="source">Bài tự soạn</p>
+        <details><summary>Lời giải</summary>
+          <p>Thay M và n vào công thức, ta có 2(x − 1) + (y + 2) − (z − 3) = 0. Khai triển rồi thu gọn.</p>
+          <p><strong>Đáp án</strong> 2x + y − z + 3 = 0. Thay M vào vế trái cho kết quả 0.</p>
+        </details>
+      </article>
+      <article class="chapter" id="chuong-6">
+        <h3>VI. Xác suất có điều kiện</h3>
+        <h4>Lý thuyết / Công thức</h4>
+        <p>Với P(B) &gt; 0, xác suất của A khi biết B đã xảy ra là P(A | B) = P(A ∩ B)/P(B). Khi chọn ngẫu nhiên đều từ một nhóm hữu hạn, ta có thể dùng số phần tử tương ứng thay cho xác suất.</p>
+        <h4>Dạng bài</h4>
+        <p>Tính xác suất có điều kiện bằng bảng tần số.</p>
+        <h4>Đề bài</h4>
+        <p>Chọn ngẫu nhiên một người trong nhóm khảo sát. Trong số 9.000 người không nhận cảnh báo, có 8.900 người không mắc bệnh. Biết người được chọn không nhận cảnh báo, xác suất người đó không mắc bệnh là bao nhiêu?</p>
+        <p class="source"><a href="https://toanmath.com/toanmath-pdf/de-chinh-thuc-ky-thi-tot-nghiep-thpt-nam-2026-mon-toan.pdf#page=2">THPT 2026 · Mã 0101 · Phần II, câu 1b</a> · Tóm lược đề</p>
+        <details><summary>Lời giải</summary>
+          <p>Điều kiện đã biết thu hẹp nhóm xét xuống 9.000 người không nhận cảnh báo. Trong nhóm này có 8.900 trường hợp thuận lợi.</p>
+          <p><strong>Đáp án</strong> 8.900/9.000 = 89/90 ≈ 98,89%. Kết quả lớn hơn 98%, nên mệnh đề 1b đúng.</p>
+        </details>
+      </article>
+    </section>
+    <section class="wrap section" id="thu-vien" aria-labelledby="library-title">
+      <div class="heading">
+        <h2 id="library-title">Thư viện đề & tài liệu</h2>
+        <p>Tìm tài liệu phù hợp với mục tiêu ôn tập của em.</p>
+      </div>
+      <div class="filters">
+        <label for="query">Tìm theo tên hoặc nguồn
+          <input id="query" type="search" placeholder="Ví dụ: Quảng Trị, tích phân">
+        </label>
+        <label for="kind">Loại tài liệu
+          <select id="kind">
+            <option value="">Tất cả loại</option>
+            <option>Đề chính thức</option>
+            <option>Đề tham khảo</option>
+            <option>Đề thi thử</option>
+            <option>Bộ đề ôn tập</option>
+            <option>Chuyên đề</option>
+          </select>
+        </label>
+        <label for="year">Năm thi
+          <select id="year"><option value="">Tất cả năm</option></select>
+        </label>
+      </div>
+      <div class="results-bar">
+        <p id="count" role="status"></p>
+        <button class="quiet" id="reset-filters" type="button" hidden>Xóa bộ lọc</button>
+      </div>
+      <div id="cards" class="cards"></div>
+      <noscript>Bật JavaScript để sử dụng bộ lọc và bài luyện.</noscript>
+    </section>
+    <section class="exercise" id="luyen-nhanh" aria-labelledby="practice-title">
+      <div class="wrap section">
+        <div class="heading">
+          <h2 id="practice-title">Luyện nhanh</h2>
+          <p>Chọn một bài, làm hết câu hỏi rồi xem lời giải.</p>
+        </div>
+        <form id="quiz" class="quiz">
+          <label class="set-label" for="set">Bài luyện<select id="set"></select></label>
+          <div id="questions"></div>
+          <div class="quiz-actions">
+            <button class="primary" type="submit">Chấm bài</button>
+            <button class="quiet" type="reset">Làm lại</button>
+            <p id="score" role="status"></p>
+          </div>
+        </form>
+      </div>
+    </section>
+  </main>
+  <footer class="wrap foot">
+    <strong>Góc Toán 12</strong>
+    <span>Đề và tài liệu mở tại trang nguồn. Bài luyện trên web được tự soạn.</span>
+  </footer>
+</body>
+</html>
